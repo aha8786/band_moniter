@@ -1,0 +1,5 @@
+*.csv
+chrome_profile/
+.DS_Store
+__pycache__/
+*.pyc
